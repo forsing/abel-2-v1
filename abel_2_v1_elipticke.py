@@ -206,7 +206,7 @@ method:           abel_elliptic
 E_next_hat:       907.284585485921
 E_match:          907.284616536311
 E hist dup@12dp:  0
-next_loto:      [5, 8, 15, 18, 29, 36, 37]
+next_loto:      [5, x, 15, y, 29, z, 37]
 
 === loto_plus ===
 csv:              loto7_4654_k58_loto_plus_1705.csv
@@ -217,10 +217,10 @@ method:           abel_elliptic
 E_next_hat:       868.888771249623
 E_match:          868.888752967059
 E hist dup@12dp:  0
-next_loto_plus:      [4, 11, 13, 19, 20, 27, 36]
+next_loto_plus:      [4, x, 13, y, 20, z, 36]
 
-next_loto:       [5, 8, 15, 18, 29, 36, 37]
-next_loto_plus:  [4, 11, 13, 19, 20, 27, 36]
+next_loto:       [5, x, 15, y, 29, z, 37]
+next_loto_plus:  [4, x, 13, y, 20, z, 36]
 """
 
 
